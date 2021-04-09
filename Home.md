@@ -1,3 +1,3 @@
 Welcome to the DokuwikiAndroid wiki!
 
-[How to install](install)
+[Local development setup](local_setup)
